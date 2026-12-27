@@ -1,0 +1,44 @@
+[
+  {
+    "providerId": "aihubmix",
+    "effort": "high",
+    "path": "/v1/responses",
+    "status": 200,
+    "model": "gpt-5.1",
+    "hasReasoning": false,
+    "reasoning": null,
+    "text": "Chat reply OK"
+  },
+  {
+    "providerId": "aihubmix",
+    "effort": "none",
+    "path": "/v1/responses",
+    "status": 200,
+    "model": "gpt-5.1",
+    "hasReasoning": false,
+    "reasoning": null,
+    "text": "Chat reply OK"
+  },
+  {
+    "providerId": "openai",
+    "effort": "high",
+    "path": "/v1/chat/completions",
+    "status": 200,
+    "model": "gpt-5.1",
+    "hasReasoning": false,
+    "reasoning": null,
+    "reasoning_effort": "high",
+    "text": "Chat reply OK"
+  },
+  {
+    "providerId": "openai",
+    "effort": "none",
+    "path": "/v1/chat/completions",
+    "status": 200,
+    "model": "gpt-5.1",
+    "hasReasoning": false,
+    "reasoning": null,
+    "reasoning_effort": "none",
+    "text": "Chat reply OK"
+  }
+]
